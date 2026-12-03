@@ -48,6 +48,12 @@ De originele projectcode staat in een aparte privé-repository. Deze repo is bed
 
 ## Screenshots
 
+<img width="1535" height="1024" alt="01 ResA-poster" src="https://github.com/user-attachments/assets/d2d36b56-3f49-48f5-af25-907d8fd9d673" />
+
+<img width="1536" height="1024" alt="06 Log in" src="https://github.com/user-attachments/assets/45816f4d-33e7-49ad-b233-587572d144cb" />
+
+<img width="1535" height="1024" alt="Planner Dashboard" src="https://github.com/user-attachments/assets/8f34d742-2fb2-40f7-b7e5-b8b47ffbab3b" />
+
 <img width="1280" height="720" alt="download" src="https://github.com/user-attachments/assets/7b3cdd44-8990-4b94-9b96-5ffbd9c35acc" />
 
 
